@@ -1,0 +1,12 @@
+﻿build/
+dist/
+*.apk
+*.idsig
+*.class
+*.dex
+*.keystore
+__pycache__/
+__pycache_check__/
+*.pyc
+.DS_Store
+Thumbs.db
